@@ -1,5 +1,5 @@
-const CACHE = 'dubai-journey-v1.1-cache';
-const CORE = ['./', './index.html', './service-worker.js'];
+const CACHE = 'dubai-journey-v1.1-icon-cache';
+const CORE = ['./', './index.html', './service-worker.js', './favicon.ico', './favicon-32.png', './apple-touch-icon.png', './app-icon-512.png'];
 const TILE_CACHE = 'dubai-map-tiles-v1';
 const TILE_LIMIT = 120;
 self.addEventListener('install', event => {
